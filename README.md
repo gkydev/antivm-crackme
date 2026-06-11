@@ -1,4 +1,4 @@
-# Executing `crackme_NoVM.exe` Inside VMware
+# Solving `crackme_NoVM` Challange Inside VMware
 
 This repository is for educational reverse-engineering research. It documents analysis of an anti-VM crackme challenge and includes only the write-up, runtime tracer, and proof log. The original challenge archive and executable are intentionally not included.
 
